@@ -1,0 +1,38 @@
+10 ejercicios básicos de JavaScript
+1. Imprimir un mensaje en consola
+Escribe un programa que muestre en consola: "Hola, JavaScript"
+
+2. Suma de dos números
+Declara dos variables con números y muestra la suma.
+
+3. Pedir el nombre al usuario
+Usa prompt() para pedir el nombre y luego muestra: "Hola, [nombre]"
+
+4. Determinar si un número es par o impar
+Pide un número y muestra si es par o impar.
+
+5. Convertir grados Celsius a Fahrenheit
+Fórmula:
+
+𝐹
+=
+𝐶
+⋅
+9
+5
++
+32
+6. Contar del 1 al 10
+Usa un for para imprimir los números del 1 al 10.
+
+7. Crear una función que salude
+Crea una función saludar(nombre) que devuelva un saludo personalizado.
+
+8. Encontrar el mayor de dos números
+Pide dos números y muestra cuál es mayor.
+
+9. Arreglo básico
+Crea un arreglo con 5 frutas y muestra la primera y la última.
+
+10. Sumar todos los números de un arreglo
+Dado un arreglo como [1, 2, 3, 4, 5], calcula la suma total usando un for.

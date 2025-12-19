@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de Adivinar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+    }
+    h1 {
+      color: #333;
+    }
+    button {
+      background: #ff6f61;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 10px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #e85c50;
+    }
+    .mensaje {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💍 Pregunta Importante</h1>
+    <p id="pregunta">¿Quieres ser mi Novia?</p>
+    <button onclick="responder(true)">Aceptar</button>
+    <button onclick="responder(false)">Cancelar</button>
+    <div class="mensaje" id="mensaje"></div>
+  </div>
+
+  <script>
+    const preguntas = [
+      "¿Quieres ser mi Novia?",
+      "¿Seguro que no? 🤔",
+      "Vamos, di que sí ❤️",
+      "No seas tímido, acepta 💍",
+      "¡No me ignores! 😅",
+      "Última oportunidad... ¿sí o no?",
+      "Si dices que no, pregunto otra vez 😎"
+    ];
+
+    function responder(acepta) {
+      const mensaje = document.getElementById("mensaje");
+      const pregunta = document.getElementById("pregunta");
+
+      if (acepta) {
+        mensaje.textContent = "❤️ ¡Te amo!";
+      } else {
+        // Elegir una pregunta aleatoria
+        const indice = Math.floor(Math.random() * preguntas.length);
+        pregunta.textContent = preguntas[indice];
+        mensaje.textContent = "😅 No puedes escapar...";
+      }
+    }
+  </script>
+</body>
+</html>
